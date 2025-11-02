@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -18,3 +19,6 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # TaskTime
 >>>>>>> 4219f0ca0545cbee73d0495b664e028ca4ab5442
+=======
+# Tasktime
+>>>>>>> 223c54a13a77609dc15e509149ab80118771e14a
